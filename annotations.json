@@ -1,0 +1,210 @@
+{
+  "licenses": [{ "name": "", "id": 0, "url": "" }],
+  "info": {
+    "contributor": "",
+    "date_created": "",
+    "description": "",
+    "url": "",
+    "version": "",
+    "year": ""
+  },
+  "categories": [{ "id": 1, "name": "Medication", "supercategory": "" }],
+  "images": [
+    {
+      "id": 1,
+      "width": 870,
+      "height": 1280,
+      "file_name": "0001.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 2,
+      "width": 640,
+      "height": 640,
+      "file_name": "0002.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 3,
+      "width": 640,
+      "height": 640,
+      "file_name": "0003.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 4,
+      "width": 675,
+      "height": 1200,
+      "file_name": "0004.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 5,
+      "width": 640,
+      "height": 640,
+      "file_name": "0005.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 6,
+      "width": 810,
+      "height": 1053,
+      "file_name": "0006.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 7,
+      "width": 640,
+      "height": 640,
+      "file_name": "0007.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 8,
+      "width": 640,
+      "height": 640,
+      "file_name": "0008.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 9,
+      "width": 640,
+      "height": 640,
+      "file_name": "0009.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 10,
+      "width": 640,
+      "height": 640,
+      "file_name": "0010.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 11,
+      "width": 862,
+      "height": 1280,
+      "file_name": "0011.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 12,
+      "width": 640,
+      "height": 640,
+      "file_name": "0012.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 13,
+      "width": 640,
+      "height": 640,
+      "file_name": "0013.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    },
+    {
+      "id": 14,
+      "width": 853,
+      "height": 1280,
+      "file_name": "0014.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 22074.33260000003,
+      "bbox": [174.18, 726.56, 296.26, 74.51],
+      "iscrowd": 0,
+      "attributes": {
+        "Name": "Xgeva",
+        "Dosage": "120  mh",
+        "Frequency": "",
+        "Notes": "Take as an alternative (to P+H)",
+        "Type": "Injection",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 11129.78000000002,
+      "bbox": [197.66, 977.65, 286.85, 38.8],
+      "iscrowd": 0,
+      "attributes": {
+        "Name": "Dexa U",
+        "Dosage": "",
+        "Frequency": "BD (twice daily)",
+        "Notes": "From day 2 to day 4; Duration: D2-D4",
+        "Type": "Tablet",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 3,
+      "image_id": 2,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 11871.34649999999,
+      "bbox": [410.73, 252.55, 175.95, 67.47],
+      "iscrowd": 0,
+      "attributes": {
+        "Name": "Anuva",
+        "Dosage": "50 mg",
+        "Frequency": "(1+0+1)",
+        "Notes": "Once in the morning and once at night",
+        "Type": "Tablet",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    }
+  ]
+}

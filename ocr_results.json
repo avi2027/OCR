@@ -1,0 +1,161 @@
+{
+  "pipeline_info": {
+    "ocr_model": "PaddleOCR 3.4.0 (PaddleX OCRResult)",
+    "date_processed": "2026-02-15",
+    "total_images": 14
+  },
+  "results": [
+    {
+      "image_id": 1,
+      "image_filename": "0001.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 2,
+      "image_filename": "0002.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 3,
+      "image_filename": "0003.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 4,
+      "image_filename": "0004.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 5,
+      "image_filename": "0005.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 6,
+      "image_filename": "0006.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 7,
+      "image_filename": "0007.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 8,
+      "image_filename": "0008.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 9,
+      "image_filename": "0009.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 10,
+      "image_filename": "0010.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 11,
+      "image_filename": "0011.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 12,
+      "image_filename": "0012.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 13,
+      "image_filename": "0013.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    },
+    {
+      "image_id": 14,
+      "image_filename": "0014.jpg",
+      "extracted_text": "",
+      "confidence_scores": [],
+      "avg_confidence": 0,
+      "medications_found": [],
+      "total_detections": 0
+    }
+  ],
+  "evaluation": {
+    "name_extraction_accuracy": 0.0,
+    "match_details": [
+      {
+        "annotation_id": 1,
+        "image_id": 1,
+        "ground_truth": "xgeva",
+        "predicted_text": "",
+        "match": false
+      },
+      {
+        "annotation_id": 2,
+        "image_id": 1,
+        "ground_truth": "dexa u",
+        "predicted_text": "",
+        "match": false
+      },
+      {
+        "annotation_id": 3,
+        "image_id": 2,
+        "ground_truth": "anuva",
+        "predicted_text": "",
+        "match": false
+      }
+    ]
+  }
+}
